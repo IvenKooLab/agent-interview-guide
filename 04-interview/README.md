@@ -4,7 +4,7 @@
 
 [244 题专题练习](questions/README.md) · [Agent 综合案例](agent-questions.md)
 
-[Python 与 Vue 加练 16 题](../07-python-vue/README.md)
+[Java 后端 40 题](../08-java/README.md) · [Python 与 Vue 加练 16 题](../07-python-vue/README.md)
 
 ## 面试资料
 

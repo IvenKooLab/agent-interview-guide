@@ -1,10 +1,10 @@
 # Agent Interview Guide
 
-**244 道主线题 · 16 道全栈加练 · Java、Python、Vue 实验**
+**300 道面试题** · [Agent 主线 244 题](04-interview/questions/README.md) · [Java 40 题](08-java/README.md) · [Python 与 Vue 16 题](07-python-vue/README.md)
 
 写给准备 Agent 应用开发面试的软件工程师。沿着一次请求，从模型推理、检索和工具调用，读到多 Agent 协作、故障恢复与评测。
 
-**[开始练习 · 244 题](04-interview/questions/README.md)**　·　[系统设计](04-interview/system-design-index.md)　·　[Java 实验案例](04-interview/agent-questions.md)
+[系统设计](04-interview/system-design-index.md)　·　[Java 实验案例](04-interview/agent-questions.md)
 
 [Python 与 Vue 加练](07-python-vue/README.md) · [AI 交付效果怎么算](06-observability/03-outcomes.md)
 
@@ -107,6 +107,13 @@
 
 - [Python 并发与 FastAPI · 8 题](07-python-vue/README.md#python-lab)
 - [Vue 3 响应式与异步竞态 · 8 题](07-python-vue/README.md#vue-lab)
+
+### [08 Java 后端面试 40 题](08-java/)
+
+- [语言、集合与对象语义](08-java/01-core.md)
+- [并发、线程池与异步任务](08-java/02-concurrency.md)
+- [JVM、GC 与生产诊断](08-java/03-jvm.md)
+- [Spring、事务与数据库](08-java/04-spring.md)
 
 ## 如何使用这些材料
 
