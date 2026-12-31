@@ -1,6 +1,6 @@
 # Agent Interview Guide
 
-**300 道面试题** · [Agent 主线 244 题](04-interview/questions/README.md) · [Java 40 题](08-java/README.md) · [Python 与 Vue 16 题](07-python-vue/README.md)
+**360 道面试题** · [MySQL、Redis、MQ 60 题](09-backend/README.md) · [Agent 主线 244 题](04-interview/questions/README.md) · [Java 40 题](08-java/README.md) · [Python 与 Vue 16 题](07-python-vue/README.md)
 
 写给准备 Agent 应用开发面试的软件工程师。沿着一次请求，从模型推理、检索和工具调用，读到多 Agent 协作、故障恢复与评测。
 
@@ -114,6 +114,13 @@
 - [并发、线程池与异步任务](08-java/02-concurrency.md)
 - [JVM、GC 与生产诊断](08-java/03-jvm.md)
 - [Spring、事务与数据库](08-java/04-spring.md)
+
+### [09 后端基础与 Agent 调度 60 题](09-backend/)
+
+- [MySQL · 20 题](09-backend/01-mysql.md)
+- [Redis · 20 题](09-backend/02-redis.md)
+- [MQ · 20 题](09-backend/03-mq.md)
+- [动手实验 · 确认丢失与重复记账](09-backend/redelivery.py)
 
 ## 如何使用这些材料
 

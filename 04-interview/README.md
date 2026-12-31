@@ -6,6 +6,8 @@
 
 [Java 后端 40 题](../08-java/README.md) · [Python 与 Vue 加练 16 题](../07-python-vue/README.md)
 
+[MySQL、Redis、MQ 60 题](../09-backend/README.md)
+
 ## 面试资料
 
 - [system-design.md](system-design.md) —— 系统设计：企业级 RAG 全架构（P99/可用性/成本四层拆解）
